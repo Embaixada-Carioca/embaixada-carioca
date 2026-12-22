@@ -4,7 +4,7 @@
 
 ## Datos
 
-- Horario (confirmado por el operador el 16 de noviembre de 2026): Todos los días de 8:00 a 20:45 hasta el 21/02/2027 (desde el 22/02: de lunes a viernes de 8:30 a 20:45 y los fines de semana de 7:45 a 20:45). Desayuno de 8:00 a 11:30 todos los días hasta el 21/02/2027 (después, desde las 8:30; 7:45 los fines de semana); almuerzo de 11:30 a 17:00 (hasta las 18:00 los fines de semana).
+- Horario (confirmado por el operador el 22 de diciembre de 2026): Todos los días de 8:00 a 20:45 hasta el 21/02/2027 (desde el 22/02: de lunes a viernes de 8:30 a 20:45 y los fines de semana de 7:45 a 20:45). Desayuno de 8:00 a 11:30 todos los días hasta el 21/02/2027 (después, desde las 8:30; 7:45 los fines de semana); almuerzo de 11:30 a 17:00 (hasta las 18:00 los fines de semana).
 - Desayuno a la carta.
 - El restaurante está en el Morro da Urca, no en la cima del Pan de Azúcar.
 - La reserva del restaurante no incluye la entrada del Parque Bondinho. Se necesita entrada para usar el teleférico, seguir al Pan de Azúcar o bajar en teleférico. Por el sendero del Morro da Urca, cuando está abierto, se puede llegar sin entrada del teleférico.
