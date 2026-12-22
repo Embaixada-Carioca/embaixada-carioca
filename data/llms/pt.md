@@ -4,7 +4,7 @@
 
 ## Fatos
 
-- Horário (confirmado pelo operador em 16/11/2026): Todos os dias das 8h às 20h45 até 21/02/2027 (a partir de 22/02: de segunda a sexta das 8h30 às 20h45 e nos fins de semana das 7h45 às 20h45). Café da manhã das 8h às 11h30 todos os dias até 21/02/2027 (depois, das 8h30; 7h45 nos fins de semana); almoço das 11h30 às 17h (até 18h aos sábados e domingos).
+- Horário (confirmado pelo operador em 22/12/2026): Todos os dias das 8h às 20h45 até 21/02/2027 (a partir de 22/02: de segunda a sexta das 8h30 às 20h45 e nos fins de semana das 7h45 às 20h45). Café da manhã das 8h às 11h30 todos os dias até 21/02/2027 (depois, das 8h30; 7h45 nos fins de semana); almoço das 11h30 às 17h (até 18h aos sábados e domingos).
 - Café da manhã à la carte.
 - O restaurante fica no Morro da Urca, e não no cume do Pão de Açúcar.
 - A reserva do restaurante não inclui o ingresso do Parque Bondinho. O ingresso é necessário para usar o teleférico, seguir ao Pão de Açúcar ou descer pelo Bondinho. Pela trilha do Morro da Urca, quando aberta, é possível chegar sem ingresso.

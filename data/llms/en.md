@@ -4,7 +4,7 @@
 
 ## Facts
 
-- Hours (confirmed by the operator on 16 November 2026): Every day from 8:00 AM to 8:45 PM until February 21, 2027 (from February 22: Monday to Friday from 8:30 AM to 8:45 PM and on weekends from 7:45 AM to 8:45 PM). Breakfast 8:00 AM to 11:30 AM every day until February 21, 2027 (then from 8:30 AM; 7:45 AM on weekends); lunch 11:30 AM to 5:00 PM (until 6:00 PM on weekends).
+- Hours (confirmed by the operator on 22 December 2026): Every day from 8:00 AM to 8:45 PM until February 21, 2027 (from February 22: Monday to Friday from 8:30 AM to 8:45 PM and on weekends from 7:45 AM to 8:45 PM). Breakfast 8:00 AM to 11:30 AM every day until February 21, 2027 (then from 8:30 AM; 7:45 AM on weekends); lunch 11:30 AM to 5:00 PM (until 6:00 PM on weekends).
 - Breakfast is à la carte.
 - The restaurant is on Urca Hill, not at the summit of Sugarloaf Mountain.
 - Restaurant reservations do not include the park ticket. A ticket is required to ride the cable car, continue to Sugarloaf Mountain or ride down. Via the Urca Hill trail, when open, you can arrive without a cable car ticket.
