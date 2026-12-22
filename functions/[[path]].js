@@ -168,6 +168,12 @@ export async function onRequest(context) {
     return redirect(context.request.url, LEGACY_REDIRECTS.get(path));
   }
 
+  // Mesma URL legada com barra final (ex.: /general-3/, 404 no Search Console em 12/2026).
+  const withoutSlash = path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : null;
+  if (withoutSlash && LEGACY_REDIRECTS.has(withoutSlash) && LEGACY_REDIRECTS.get(withoutSlash) !== path) {
+    return redirect(context.request.url, LEGACY_REDIRECTS.get(withoutSlash));
+  }
+
   if (path === "/") {
     return (await storedHtml(context, "/index.html")) || context.next();
   }
