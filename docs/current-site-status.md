@@ -194,3 +194,9 @@ Desativados: 30 workflows legados de correção automática ou execução manual
 5. Publicar capacidades, faixas de investimento e calendário apenas com dados comerciais aprovados.
 6. Continuar a revisão editorial nativa das 12 diferenças PT/EN/ES.
 7. Monitorar respostas 5xx/erros transitórios no Cloudflare.
+
+## Horário temporário até 21/02/2027
+
+- Confirmado por Leonardo em 22/12/2026: todos os dias das 8h às 20h45 até 21/02/2027. Fechamento continua 20h45.
+- O site mostra o horário temporário com o horário normal entre parênteses, e o JSON-LD do restaurante tem `specialOpeningHoursSpecification` de 2026-12-22 a 2027-02-21.
+- Em 22/02/2027, reverter este PR para voltar ao horário normal (seg–sex 8h30–20h45, sáb–dom 7h45–20h45).
