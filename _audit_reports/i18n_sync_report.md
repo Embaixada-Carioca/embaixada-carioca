@@ -1,6 +1,6 @@
 # Relatório de Sincronização i18n PT/EN/ES
 
-Gerado em: 2026-12-22 12:40:51
+Gerado em: 2026-12-22 12:50:11
 
 - PT: 24 arquivos
 - EN: 32 arquivos

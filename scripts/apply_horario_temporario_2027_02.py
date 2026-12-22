@@ -64,6 +64,7 @@ SIMPLE += [
  ('Lun–vie 8:30–20:45 · sáb–dom 7:45–20:45', 'Todos los días 8:00–20:45 hasta el 21/02'),
  ('Lun–vie 8:30–20:45; sáb–dom 7:45–20:45', 'Todos los días 8:00–20:45 hasta el 21/02'),
 ]
+SIMPLE += [('Embaixada Carioca, 8:30 AM (7:45 AM on weekends) to 8:45 PM', 'Embaixada Carioca, 8:00 AM to 8:45 PM (daily until Feb 21)'), ('Embaixada Carioca, de 8:30 (7:45 los fines de semana) a 20:45', 'Embaixada Carioca, de 8:00 a 20:45 (todos los días hasta el 21/02)'), ('8:30 AM (7:45 AM on weekends) to 11:30 AM', '8:00 to 11:30 AM (daily until Feb 21)'), ('de 8:30 (7:45 los fines de semana) a 11:30', 'de 8:00 a 11:30 (todos los días hasta el 21/02)'), ('opens 8:30 AM (7:45 AM weekends)', 'opens 8:00 AM (daily until Feb 21)')]
 SPECIAL = [{'@type':'OpeningHoursSpecification','dayOfWeek':['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],
             'opens':'08:00','closes':'20:45','validFrom':'2026-12-22','validThrough':'2027-02-21'}]
 JSONLD = re.compile(r'(<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>)(.*?)(</script>)', re.I | re.S)
