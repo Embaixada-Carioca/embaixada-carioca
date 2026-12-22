@@ -10,6 +10,7 @@ const cases=[
  ['/es/donde-comer-cerca-de-pan-de-azucar','/es/donde-comer-cerca-del-pan-de-azucar.html'],
  ['/es/o-que-fazer-depois-do-bondinho-pao-de-acucar/','/es/o-que-fazer-depois-do-bondinho-pao-de-acucar.html'],
  ['/es/como-chegar.html','/es/como-llegar.html'],
+ ['/general-3/','/'],
 ];
 for(const [path,destination] of cases){
  let assetReads=0;
@@ -68,4 +69,4 @@ for(const [path,accept,type] of [['/feijoada.md','*/*','markdown'],['/feijoada.h
 const hiddenMd=await onRequest({request:new Request('https://www.embaixadacarioca.com/_md/feijoada.md'),env:{ASSETS:mdAssets},next(){throw Error('must not reach assets');}});
 assert.equal(hiddenMd.status,404);
 
-console.log('Router regression checks: PASS (8 redirects, 3 stored pages, unknown 404, 9 revalidation cases, 404 page, 32 consolidated URLs, 4 markdown cases).');
+console.log('Router regression checks: PASS (9 redirects, 3 stored pages, unknown 404, 9 revalidation cases, 404 page, 32 consolidated URLs, 4 markdown cases).');
